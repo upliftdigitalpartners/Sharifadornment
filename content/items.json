@@ -1460,7 +1460,7 @@
  {
   "description": "",
   "price": "$38",
-  "soldOut": false,
+  "soldOut": true,
   "featured": true,
   "images": [
    "assets/uploads/piece-mvetk8oa1.jpg",
