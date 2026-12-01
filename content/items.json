@@ -4,7 +4,9 @@
   "price": "$42",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/golden-nightingale-velvet-clutch-mx485tn80.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -25,7 +27,9 @@
   "price": "$40",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/pastel-lavender-silk-clutch-mx4867xi1.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -67,7 +71,9 @@
   "price": "$40",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/begum-burgundy-velvet-clutch-mx4871eo2.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -88,7 +94,9 @@
   "price": "$42",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/marigold-silk-clutch-mx4882dl4.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
