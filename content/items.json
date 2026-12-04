@@ -25,7 +25,7 @@
  {
   "description": "",
   "price": "$40",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [
    "assets/uploads/pastel-lavender-silk-clutch-mx4867xi1.jpg"
