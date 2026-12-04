@@ -92,7 +92,7 @@
  {
   "description": "",
   "price": "$42",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [
    "assets/uploads/marigold-silk-clutch-mx4882dl4.jpg"
@@ -2992,7 +2992,7 @@
  {
   "description": "A sculpted box clutch in deep red with ivory floral work and a gold chain strap.",
   "price": "$45",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [],
   "video": "",
