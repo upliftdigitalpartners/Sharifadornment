@@ -1,5 +1,29 @@
 [
  {
+  "description": "An ivory box clutch embroidered with the Taj Mahal in gold, with a chain strap.",
+  "price": "$42",
+  "soldOut": false,
+  "featured": true,
+  "images": [
+   "assets/uploads/taj-embroidered-clutch-mxb6mzyq1.jpg",
+   "assets/uploads/taj-embroidered-clutch-mxb6n04z2.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "taj-embroidered-clutch",
+  "name": "Taj Embroidered Clutch",
+  "collection": "potli",
+  "image": "assets/uploads/taj-embroidered-clutch-mxb6mmv10.jpg"
+ },
+ {
   "description": "",
   "price": "$38",
   "soldOut": false,
@@ -200,30 +224,6 @@
   "name": "The Mayura Ivory Clutch",
   "collection": "potli",
   "image": "assets/uploads/img-6669-mx3hw1dy7.jpg"
- },
- {
-  "description": "An ivory box clutch embroidered with the Taj Mahal in gold, with a chain strap.",
-  "price": "$42",
-  "soldOut": false,
-  "featured": true,
-  "images": [
-   "assets/uploads/taj-embroidered-clutch-mxb6mzyq1.jpg",
-   "assets/uploads/taj-embroidered-clutch-mxb6n04z2.jpg"
-  ],
-  "video": "",
-  "size": "",
-  "isNew": false,
-  "lastOne": false,
-  "rent": false,
-  "rentPrice": "",
-  "pairs": [],
-  "was": "",
-  "options": [],
-  "optionLabel": "",
-  "id": "taj-embroidered-clutch",
-  "name": "Taj Embroidered Clutch",
-  "collection": "potli",
-  "image": "assets/uploads/taj-embroidered-clutch-mxb6mmv10.jpg"
  },
  {
   "description": "",
@@ -2994,7 +2994,7 @@
  },
  {
   "description": "A sculpted gold leaf clutch inlaid with mother-of-pearl, with a chain strap.",
-  "price": "$100",
+  "price": "$110",
   "soldOut": false,
   "featured": false,
   "images": [],
