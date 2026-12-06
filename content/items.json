@@ -183,7 +183,9 @@
   "price": "$40",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/img-6666-mx3hw1af5.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -197,7 +199,7 @@
   "id": "gulbahar-silk-clutch",
   "name": "Gulbahar Silk clutch",
   "collection": "potli",
-  "image": "assets/uploads/img-6666-mx3hw1af5.jpg"
+  "image": "assets/uploads/gulbahar-silk-clutch-mxc0z8922.jpg"
  },
  {
   "description": "",
@@ -2560,7 +2562,9 @@
   "price": "$40",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/piece-mv3c30fa.webp"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -2574,7 +2578,7 @@
   "id": "black-circular-clutch-bag",
   "name": "Black Circular Clutch Bag",
   "collection": "potli",
-  "image": "assets/uploads/piece-mv3c30fa.webp"
+  "image": "assets/uploads/black-circular-clutch-bag-mxc0xl981.jpg"
  },
  {
   "description": "A stack of carved antique-gold kangan bangles set with small ruby and emerald stones. Wear the full stack or split it between both wrists.",
