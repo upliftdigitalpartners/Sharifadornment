@@ -1,5 +1,26 @@
 [
  {
+  "description": "",
+  "price": "$38",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "podmobilash-potli-bag",
+  "name": "Podmobilash Potli Bag",
+  "collection": "potli",
+  "image": "assets/uploads/piece-mxc0wgl20.jpg"
+ },
+ {
   "description": "An ivory box clutch embroidered with the Taj Mahal in gold, with a chain strap.",
   "price": "$42",
   "soldOut": false,
