@@ -206,7 +206,10 @@
   "price": "$42",
   "soldOut": false,
   "featured": true,
-  "images": [],
+  "images": [
+   "assets/uploads/taj-embroidered-clutch-mxb6mzyq1.jpg",
+   "assets/uploads/taj-embroidered-clutch-mxb6n04z2.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -220,7 +223,7 @@
   "id": "taj-embroidered-clutch",
   "name": "Taj Embroidered Clutch",
   "collection": "potli",
-  "image": "assets/gallery/taj-embroidered-clutch.webp"
+  "image": "assets/uploads/taj-embroidered-clutch-mxb6mmv10.jpg"
  },
  {
   "description": "",
