@@ -2997,7 +2997,9 @@
   "price": "$110",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/gallery/mother-of-pearl-leaf-clutch.webp"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -3011,7 +3013,7 @@
   "id": "mother-of-pearl-leaf-clutch",
   "name": "Mother-of-Pearl Leaf Clutch",
   "collection": "potli",
-  "image": "assets/gallery/mother-of-pearl-leaf-clutch.webp"
+  "image": "assets/uploads/mother-of-pearl-leaf-clutch-mxbxrizo0.jpg"
  },
  {
   "description": "A sculpted box clutch in deep red with ivory floral work and a gold chain strap.",
