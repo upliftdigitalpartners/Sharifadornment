@@ -228,7 +228,7 @@
  {
   "description": "",
   "price": "$42",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [],
   "video": "",
