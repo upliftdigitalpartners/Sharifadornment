@@ -1782,7 +1782,7 @@
  },
  {
   "description": "",
-  "price": "$45",
+  "price": "$40",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -1795,7 +1795,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$45",
   "options": [],
   "optionLabel": "",
   "id": "maroon-mala-set",
