@@ -1412,7 +1412,7 @@
  },
  {
   "description": "",
-  "price": "$32",
+  "price": "$29",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -1423,7 +1423,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$32",
   "options": [],
   "optionLabel": "",
   "id": "gray-empire-set-in-dual-tone",
