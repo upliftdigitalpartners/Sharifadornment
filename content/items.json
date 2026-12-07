@@ -1935,7 +1935,7 @@
  },
  {
   "description": "",
-  "price": "$50",
+  "price": "$47",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -1948,7 +1948,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$50",
   "options": [],
   "optionLabel": "",
   "id": "ethnic-green-stone-pearl-silver-jewelry-se",
@@ -2243,12 +2243,12 @@
  },
  {
   "description": "",
-  "price": "$42",
+  "price": "$38",
   "soldOut": false,
   "featured": false,
   "images": [],
   "video": "",
-  "size": "",
+  "size": "$42",
   "isNew": false,
   "lastOne": false,
   "rent": false,
