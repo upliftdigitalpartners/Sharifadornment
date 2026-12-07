@@ -891,7 +891,7 @@
   <g:description>Danity Necklace Set with Elephant Motif</g:description>
   <g:link>https://sharifadornment.com/p/danity-necklace-set-with-elephant-motif.html</g:link>
   <g:image_link>https://sharifadornment.com/assets/uploads/piece-mvfxuq9of.jpg</g:image_link>
-  <g:availability>out of stock</g:availability>
+  <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>34.00 USD</g:price>
   <g:brand>Sharif Adornment</g:brand>
@@ -1005,6 +1005,7 @@
   <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>45.00 USD</g:price>
+  <g:sale_price>40.00 USD</g:sale_price>
   <g:brand>Sharif Adornment</g:brand>
   <g:product_type>Silver Look-Alike Sets 🤍</g:product_type>
 </item>

@@ -1541,7 +1541,7 @@
  {
   "description": "",
   "price": "$34",
-  "soldOut": true,
+  "soldOut": false,
   "featured": false,
   "images": [],
   "video": "",
@@ -1735,7 +1735,7 @@
  },
  {
   "description": "",
-  "price": "$45",
+  "price": "$40",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -1748,7 +1748,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$45",
   "options": [],
   "optionLabel": "",
   "id": "long-silver-look-alike-long-necklace",
