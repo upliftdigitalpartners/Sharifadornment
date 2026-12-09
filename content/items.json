@@ -1,6 +1,28 @@
 [
  {
   "description": "",
+  "price": "$25",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": true,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "hair-bun-accessories",
+  "name": "Hair Bun Accessories",
+  "collection": "other-accessories",
+  "image": "assets/uploads/piece-mxgaj73c2.jpg",
+  "newSince": "2026-12-09"
+ },
+ {
+  "description": "",
   "price": "70",
   "soldOut": false,
   "featured": false,
