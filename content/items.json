@@ -50,7 +50,9 @@
   "price": "$25",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/piece-mxgaj73c2.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": true,
@@ -64,7 +66,7 @@
   "id": "hair-bun-accessories",
   "name": "Hair Bun Accessories",
   "collection": "other-accessories",
-  "image": "assets/uploads/piece-mxgaj73c2.jpg",
+  "image": "assets/uploads/hair-bun-accessories-mxgavwjm1.jpg",
   "newSince": "2026-12-09"
  },
  {
