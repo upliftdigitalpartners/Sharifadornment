@@ -1,6 +1,30 @@
 [
  {
   "description": "",
+  "price": "$38",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/piece-mxgamz611.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": true,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "rajwadi-hathphool",
+  "name": "Rajwadi hathphool",
+  "collection": "finger-rings-and-hathphool",
+  "image": "assets/uploads/piece-mxgamz4f0.jpg",
+  "newSince": "2026-12-09"
+ },
+ {
+  "description": "",
   "price": "$25",
   "soldOut": false,
   "featured": false,
