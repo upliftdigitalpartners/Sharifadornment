@@ -1,6 +1,28 @@
 [
  {
   "description": "",
+  "price": "$20",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": true,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "two-tier-hair-bun-accessories-with-tana",
+  "name": "Two tier Hair bun accessories with Tana",
+  "collection": "other-accessories",
+  "image": "assets/uploads/piece-mxgarnyb2.jpg",
+  "newSince": "2026-12-09"
+ },
+ {
+  "description": "",
   "price": "$38",
   "soldOut": false,
   "featured": false,
