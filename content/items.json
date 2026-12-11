@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "$35",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "$38",
+  "options": [],
+  "optionLabel": "",
+  "id": "zari-pearl-bloom-potli",
+  "name": "Zari & Pearl Bloom Potli",
+  "collection": "potli",
+  "image": "assets/uploads/piece-mxj6fk4c0.jpg"
+ },
+ {
+  "description": "",
   "price": "$20",
   "soldOut": false,
   "featured": false,
