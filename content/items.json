@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "$18",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "sobdhatara-hathphool",
+  "name": "Sobdhatara Hathphool",
+  "collection": "finger-rings-and-hathphool",
+  "image": "assets/uploads/piece-mxj7kl631.jpg"
+ },
+ {
+  "description": "",
   "price": "$35",
   "soldOut": false,
   "featured": false,
