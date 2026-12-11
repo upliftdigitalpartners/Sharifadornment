@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "$35",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "golden-bird-cuff-bangle",
+  "name": "Golden bird Cuff bangle",
+  "collection": "bangles",
+  "image": "assets/uploads/piece-mxj7h08s0.jpg"
+ },
+ {
+  "description": "",
   "price": "$32",
   "soldOut": false,
   "featured": false,
