@@ -1,5 +1,28 @@
 [
  {
+  "description": "",
+  "price": "$32",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/piece-mxj6pzwa1.jpg"
+  ],
+  "video": "",
+  "size": "2.6 open-able",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "gajra-bala",
+  "name": "Gajra Bala",
+  "collection": "bangles",
+  "image": "assets/uploads/piece-mxj6pzsr0.jpg"
+ },
+ {
   "description": "A sculpted gold leaf clutch inlaid with mother-of-pearl, with a chain strap.",
   "price": "$110",
   "soldOut": false,
@@ -2824,7 +2847,7 @@
  {
   "description": "A stack of carved antique-gold kangan bangles set with small ruby and emerald stones. Wear the full stack or split it between both wrists.",
   "price": "$70",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [],
   "video": "",
