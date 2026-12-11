@@ -1170,7 +1170,7 @@
  {
   "description": "",
   "price": "$45",
-  "soldOut": false,
+  "soldOut": true,
   "featured": true,
   "images": [],
   "video": "",
