@@ -1,6 +1,29 @@
 [
  {
   "description": "",
+  "price": "$75",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/sabyasachi-inspired-heavy-necklace-set-mxo5fpz01.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "sabyasachi-inspired-heavy-necklace-set",
+  "name": "SABYASACHI Inspired Heavy Necklace Set",
+  "collection": "kundan",
+  "image": "assets/uploads/sabyasachi-inspired-heavy-necklace-set-mxo5fgi80.jpg"
+ },
+ {
+  "description": "",
   "price": "$18",
   "soldOut": false,
   "featured": false,
@@ -1230,27 +1253,6 @@
   "name": "Mayurakshi Silver Look-Alike Set",
   "collection": "oxidized",
   "image": "assets/uploads/mayurakshi-silver-look-alike-set-mvv0a22l1.jpg"
- },
- {
-  "description": "",
-  "price": "$75",
-  "soldOut": true,
-  "featured": false,
-  "images": [],
-  "video": "",
-  "size": "",
-  "isNew": false,
-  "lastOne": false,
-  "rent": false,
-  "rentPrice": "",
-  "pairs": [],
-  "was": "",
-  "options": [],
-  "optionLabel": "",
-  "id": "sabyasachi-inspired-heavy-necklace-set",
-  "name": "SABYASACHI Inspired Heavy Necklace Set",
-  "collection": "kundan",
-  "image": "assets/uploads/piece-mvssco7n0.jpg"
  },
  {
   "description": "",
