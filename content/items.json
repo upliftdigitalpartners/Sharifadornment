@@ -705,10 +705,12 @@
  },
  {
   "description": "",
-  "price": "$70",
+  "price": "$67",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/pushpamanjari-necklace-set-mxp0xk191.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -716,13 +718,13 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$70",
   "options": [],
   "optionLabel": "",
   "id": "pushpamanjari-necklace-set",
   "name": "Pushpamanjari Necklace Set",
   "collection": "bridal",
-  "image": "assets/uploads/pushpamanjari-necklace-set-mxe7yu3s2.jpg"
+  "image": "assets/uploads/pushpamanjari-necklace-set-mxp0x1jg0.jpg"
  },
  {
   "description": "",
