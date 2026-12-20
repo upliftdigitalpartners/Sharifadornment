@@ -1,7 +1,7 @@
 [
  {
   "description": "",
-  "price": "$95",
+  "price": "$85",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -15,7 +15,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$95",
   "options": [],
   "optionLabel": "",
   "id": "emerald-royal-set",
