@@ -1,6 +1,30 @@
 [
  {
   "description": "",
+  "price": "$56",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/piece-mxw92bb94.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": true,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "flying-peacock-exclusive-set",
+  "name": "Flying Peacock Exclusive set",
+  "collection": "kundan",
+  "image": "assets/uploads/piece-mxw92b8z3.jpg",
+  "newSince": "2026-12-20"
+ },
+ {
+  "description": "",
   "price": "$85",
   "soldOut": false,
   "featured": false,
