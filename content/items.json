@@ -1,6 +1,30 @@
 [
  {
   "description": "",
+  "price": "$95",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/piece-mxw8znkk1.jpg",
+   "assets/uploads/piece-mxw8znqm2.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "emerald-royal-set",
+  "name": "Emerald Royal Set",
+  "collection": "kundan",
+  "image": "assets/uploads/piece-mxw8zngy0.jpg"
+ },
+ {
+  "description": "",
   "price": "$35",
   "soldOut": false,
   "featured": false,
