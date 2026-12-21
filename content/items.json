@@ -2728,7 +2728,7 @@
  },
  {
   "description": "",
-  "price": "$22",
+  "price": "$16",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -2739,7 +2739,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$22",
   "options": [],
   "optionLabel": "",
   "id": "royal-blue-bugadiearcuff",
@@ -2833,7 +2833,7 @@
  },
  {
   "description": "",
-  "price": "$30",
+  "price": "$25",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -2846,7 +2846,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$30",
   "options": [],
   "optionLabel": "",
   "id": "the-pearl-cascade-jhumkas",
