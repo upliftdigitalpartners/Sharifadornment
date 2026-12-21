@@ -1550,7 +1550,7 @@
   <g:image_link>https://sharifadornment.com/assets/uploads/piece-mv4ig0vl9.jpg</g:image_link>
   <g:additional_image_link>https://sharifadornment.com/assets/uploads/piece-mv4ig0jg8.jpg</g:additional_image_link>
   <g:additional_image_link>https://sharifadornment.com/assets/uploads/piece-mv4if1of7.jpg</g:additional_image_link>
-  <g:availability>in stock</g:availability>
+  <g:availability>out of stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>35.00 USD</g:price>
   <g:brand>Sharif Adornment</g:brand>
@@ -1577,6 +1577,7 @@
   <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>24.00 USD</g:price>
+  <g:sale_price>14.00 USD</g:sale_price>
   <g:brand>Sharif Adornment</g:brand>
   <g:product_type>Earrings &amp; Jhumkas ✨</g:product_type>
 </item>

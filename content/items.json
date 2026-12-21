@@ -2705,7 +2705,7 @@
  {
   "description": "",
   "price": "$35",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [
    "assets/uploads/piece-mv4ig0jg8.webp",
@@ -2749,7 +2749,7 @@
  },
  {
   "description": "",
-  "price": "$24",
+  "price": "$14",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -2760,7 +2760,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$24",
   "options": [],
   "optionLabel": "",
   "id": "floral-ruby-kashmiri-earrings",
