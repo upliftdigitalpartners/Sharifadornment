@@ -2069,7 +2069,7 @@
  },
  {
   "description": "",
-  "price": "$22",
+  "price": "$18",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -2080,7 +2080,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$22",
   "options": [],
   "optionLabel": "",
   "id": "peacock-earcuff",
