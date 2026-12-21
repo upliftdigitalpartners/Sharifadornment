@@ -26,7 +26,7 @@
  {
   "description": "",
   "price": "$85",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [
    "assets/uploads/piece-mxw8znkk1.jpg",
