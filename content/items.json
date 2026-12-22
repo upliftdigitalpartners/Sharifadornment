@@ -219,7 +219,7 @@
  },
  {
   "description": "",
-  "price": "$35",
+  "price": "$32",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -230,7 +230,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$38",
   "options": [],
   "optionLabel": "",
   "id": "golden-bird-cuff-bangle",
