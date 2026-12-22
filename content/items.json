@@ -73,7 +73,9 @@
   "price": "$50",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/img-8436-mxoy0tog1.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
@@ -87,7 +89,7 @@
   "id": "pushpa-moti-kada-pair",
   "name": "Pushpa Moti Kada Pair",
   "collection": "bangles",
-  "image": "assets/uploads/img-8436-mxoy0tog1.jpg"
+  "image": "assets/uploads/pushpa-moti-kada-pair-mxzbmzqb0.jpg"
  },
  {
   "description": "",
