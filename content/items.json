@@ -1890,7 +1890,7 @@
  {
   "description": "",
   "price": "$35",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [
    "assets/uploads/piece-mviiyzn21.jpg"
@@ -2218,25 +2218,24 @@
  },
  {
   "description": "",
-  "price": "$42",
+  "price": "$38",
   "soldOut": false,
-  "featured": true,
+  "featured": false,
   "images": [],
   "video": "",
   "size": "",
-  "isNew": true,
+  "isNew": false,
   "lastOne": false,
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$45",
   "options": [],
   "optionLabel": "",
   "id": "maya-peacock-set",
   "name": "Maya Peacock Set",
   "collection": "oxidized",
-  "image": "assets/uploads/piece-mvetp7g45.jpg",
-  "newSince": "2026-11-12"
+  "image": "assets/uploads/piece-mvetp7g45.jpg"
  },
  {
   "description": "",
