@@ -1,6 +1,30 @@
 [
  {
   "description": "",
+  "price": "$105",
+  "soldOut": false,
+  "featured": true,
+  "images": [
+   "assets/uploads/piece-my37iw9s8.jpg",
+   "assets/uploads/piece-my37iwbya.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "$110",
+  "options": [],
+  "optionLabel": "",
+  "id": "banolata-pakhi-set",
+  "name": "Banolata Pakhi Set",
+  "collection": "kundan",
+  "image": "assets/uploads/piece-my37iwb09.jpg"
+ },
+ {
+  "description": "",
   "price": "$45",
   "soldOut": false,
   "featured": false,
