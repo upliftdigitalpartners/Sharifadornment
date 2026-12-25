@@ -1,6 +1,29 @@
 [
  {
   "description": "",
+  "price": "$45",
+  "soldOut": false,
+  "featured": false,
+  "images": [
+   "assets/uploads/piece-my37geem6.jpg"
+  ],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "sabyasachi-inspired-choker-set",
+  "name": "SABYASACHI inspired choker set",
+  "collection": "kundan",
+  "image": "assets/uploads/piece-my37geh07.jpg"
+ },
+ {
+  "description": "",
   "price": "$22",
   "soldOut": false,
   "featured": false,
