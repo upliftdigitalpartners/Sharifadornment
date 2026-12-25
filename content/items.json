@@ -1,7 +1,7 @@
 [
  {
   "description": "",
-  "price": "22",
+  "price": "$22",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -22,7 +22,7 @@
  },
  {
   "description": "",
-  "price": "12",
+  "price": "$12",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -43,7 +43,7 @@
  },
  {
   "description": "",
-  "price": "24",
+  "price": "$24",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -64,7 +64,7 @@
  },
  {
   "description": "",
-  "price": "19",
+  "price": "$19",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -85,7 +85,7 @@
  },
  {
   "description": "",
-  "price": "25",
+  "price": "$25",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -96,13 +96,13 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$28",
   "options": [],
   "optionLabel": "",
   "id": "sabyasachi-inspired-bracelet-bangle",
   "name": "SABYASACHI inspired bracelet bangle",
   "collection": "bangles",
-  "image": "assets/uploads/img-9191-my378w2o0.jpg"
+  "image": "assets/uploads/sabyasachi-inspired-bracelet-bangle-my37eg435.jpg"
  },
  {
   "description": "",
