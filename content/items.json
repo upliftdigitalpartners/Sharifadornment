@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "25",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "sabyasachi-inspired-bracelet-bangle",
+  "name": "SABYASACHI inspired bracelet bangle",
+  "collection": "bangles",
+  "image": "assets/uploads/img-9191-my378w2o0.jpg"
+ },
+ {
+  "description": "",
   "price": "$56",
   "soldOut": false,
   "featured": false,
