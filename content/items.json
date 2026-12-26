@@ -3353,7 +3353,7 @@
  },
  {
   "description": "Multicolour stones set kundan-style in gold, with a matching tikka — bright enough to carry a simple outfit.",
-  "price": "$65",
+  "price": "$60",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -3364,10 +3364,10 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [
-   "antique-gold-kangan-stack",
-   "taj-embroidered-clutch"
+   "taj-embroidered-clutch",
+   "antique-gold-kangan-stack"
   ],
-  "was": "",
+  "was": "$65",
   "options": [],
   "optionLabel": "",
   "id": "navratna-kundan-set",
