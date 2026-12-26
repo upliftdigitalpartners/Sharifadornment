@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "$42",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "",
+  "options": [],
+  "optionLabel": "",
+  "id": "shapla-bala-pair",
+  "name": "Shapla Bala pair",
+  "collection": "bangles",
+  "image": "assets/uploads/piece-my4nzfo60.jpg"
+ },
+ {
+  "description": "",
   "price": "$105",
   "soldOut": false,
   "featured": true,
