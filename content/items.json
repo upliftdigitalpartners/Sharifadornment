@@ -1976,7 +1976,7 @@
  },
  {
   "description": "",
-  "price": "$60",
+  "price": "$55",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -1987,7 +1987,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$65",
   "options": [],
   "optionLabel": "",
   "id": "meenakari-ad-mala-set",
