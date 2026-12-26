@@ -2020,7 +2020,7 @@
  },
  {
   "description": "",
-  "price": "$35",
+  "price": "$30",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -2031,7 +2031,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$35",
   "options": [],
   "optionLabel": "",
   "id": "moyur-black-beads-set-in-dual-tone",
