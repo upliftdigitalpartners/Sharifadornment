@@ -1241,7 +1241,7 @@
  },
  {
   "description": "",
-  "price": "$45",
+  "price": "$40",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -1252,7 +1252,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$45",
   "options": [],
   "optionLabel": "",
   "id": "boshonto-haowa",
@@ -1349,7 +1349,7 @@
  },
  {
   "description": "",
-  "price": "$38",
+  "price": "$32",
   "soldOut": false,
   "featured": false,
   "images": [],
@@ -1360,7 +1360,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$38",
   "options": [],
   "optionLabel": "",
   "id": "mint-prohor-necklace-set",
@@ -1519,7 +1519,7 @@
  },
  {
   "description": "",
-  "price": "$45",
+  "price": "$42",
   "soldOut": false,
   "featured": false,
   "images": [
@@ -1532,7 +1532,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$48",
   "options": [],
   "optionLabel": "",
   "id": "phulpakhi-necklace-set",
@@ -1566,7 +1566,7 @@
  {
   "description": "",
   "price": "$39",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [],
   "video": "",

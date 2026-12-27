@@ -731,6 +731,7 @@
   <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>45.00 USD</g:price>
+  <g:sale_price>40.00 USD</g:sale_price>
   <g:brand>Sharif Adornment</g:brand>
   <g:product_type>Silver Look-Alike Sets 🤍</g:product_type>
 </item>
@@ -794,6 +795,7 @@
   <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>38.00 USD</g:price>
+  <g:sale_price>32.00 USD</g:sale_price>
   <g:brand>Sharif Adornment</g:brand>
   <g:product_type>Silver Look-Alike Sets 🤍</g:product_type>
 </item>
@@ -893,7 +895,8 @@
   <g:additional_image_link>https://sharifadornment.com/assets/uploads/piece-mvy5ex551.jpg</g:additional_image_link>
   <g:availability>in stock</g:availability>
   <g:condition>new</g:condition>
-  <g:price>45.00 USD</g:price>
+  <g:price>48.00 USD</g:price>
+  <g:sale_price>42.00 USD</g:sale_price>
   <g:brand>Sharif Adornment</g:brand>
   <g:product_type>Bridal Sets ❤️</g:product_type>
 </item>
@@ -916,7 +919,7 @@
   <g:description>Nishipadma Silver Look-Alike Set</g:description>
   <g:link>https://sharifadornment.com/p/nishipadma-silver-look-alike-set.html</g:link>
   <g:image_link>https://sharifadornment.com/assets/uploads/nishipadma-silver-look-alike-set-mvv09eg30.jpg</g:image_link>
-  <g:availability>in stock</g:availability>
+  <g:availability>out of stock</g:availability>
   <g:condition>new</g:condition>
   <g:price>39.00 USD</g:price>
   <g:brand>Sharif Adornment</g:brand>
