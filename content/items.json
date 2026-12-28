@@ -975,7 +975,11 @@
   "price": "$35",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/podmobilash-potli-bag-my7t70yw0.jpg",
+   "assets/uploads/podmobilash-potli-bag-my7t715q1.jpg",
+   "assets/uploads/podmobilash-potli-bag-my7t71d32.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
