@@ -798,7 +798,10 @@
   "price": "$35",
   "soldOut": false,
   "featured": false,
-  "images": [],
+  "images": [
+   "assets/uploads/zari-pearl-bloom-potli-my7t7l7a3.jpg",
+   "assets/uploads/zari-pearl-bloom-potli-my7t7ldk4.jpg"
+  ],
   "video": "",
   "size": "",
   "isNew": false,
