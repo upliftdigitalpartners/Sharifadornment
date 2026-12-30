@@ -1747,7 +1747,7 @@
  },
  {
   "description": "",
-  "price": "$54",
+  "price": "$48",
   "soldOut": false,
   "featured": true,
   "images": [],
@@ -1758,7 +1758,7 @@
   "rent": false,
   "rentPrice": "",
   "pairs": [],
-  "was": "",
+  "was": "$54",
   "options": [],
   "optionLabel": "",
   "id": "the-gulmohar-pearl-choker",
