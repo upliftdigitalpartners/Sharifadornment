@@ -1,6 +1,27 @@
 [
  {
   "description": "",
+  "price": "$37",
+  "soldOut": false,
+  "featured": false,
+  "images": [],
+  "video": "",
+  "size": "",
+  "isNew": false,
+  "lastOne": false,
+  "rent": false,
+  "rentPrice": "",
+  "pairs": [],
+  "was": "$40",
+  "options": [],
+  "optionLabel": "",
+  "id": "midnight-sapphire-dual-tone-peacock-pendant-set",
+  "name": "Midnight Sapphire Dual-Tone Peacock Pendant Set",
+  "collection": "oxidized",
+  "image": "assets/uploads/piece-myc3arrs0.jpg"
+ },
+ {
+  "description": "",
   "price": "$39",
   "soldOut": false,
   "featured": false,
@@ -1596,7 +1617,7 @@
  {
   "description": "",
   "price": "$44",
-  "soldOut": false,
+  "soldOut": true,
   "featured": false,
   "images": [],
   "video": "",
